@@ -1,4 +1,4 @@
-# 💫 About Me:
+# Hi 👋 I'm Reza
 🔭 I’m currently working on Web & Mobile App Development Projects for clients<br>👯 I’m looking to collaborate on Full-Stack Web & Cross-Platform App Projects<br>🤝 I’m looking for help with Scalable App Architecture & UI/UX Design<br>🌱 I’m currently learning Modern Web Frameworks & Mobile Tech Stacks<br>💬 Ask me about Web Development, Mobile Apps, and Freelance Solutions<br>⚡ Fun fact A Computer Science student who turns coffee into responsive websites & apps!
 
 
