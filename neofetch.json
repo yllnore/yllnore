@@ -1,0 +1,29 @@
+{
+  "title": "reza@yllnore",
+  "login": "yllnore",
+  "sections": [
+    { "fields": [
+      ["OS", "Windows"],
+      ["Uptime.GitHub", "{{uptime}}"],
+      ["Host", "Politeknik Negeri Samarinda"],
+      ["Kernel", "Computer Science (student)"],
+      ["IDE", "VS Code"]
+    ]},
+    { "fields": [
+      ["Languages.Programming", "TypeScript, JavaScript, Java, Kotlin"],
+      ["Languages.Real", "Indonesia, English"],
+      ["Learning", "Modern Web Frameworks, Mobile Tech Stacks"]
+    ]},
+    { "fields": [
+      ["Role", "Web & Mobile App Developer"],
+      ["Focus", "Full-Stack Web, Cross-Platform Apps"],
+      ["Open.To", "Collaboration, Freelance Projects"]
+    ]},
+    { "title": "- Contact", "fields": [
+      ["Email.Personal", "reza.putrasya@gmail.com"],
+      ["Instagram", "@glhfza"],
+      ["GitHub", "@yllnore"]
+    ]}
+  ],
+  "fallbackStats": { "repos": 11, "stars": 0, "followers": 1, "following": 1 }
+}
